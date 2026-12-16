@@ -81,7 +81,7 @@ Last updated: `3/09/2026`
 | **City of Petaluma**                                                          | ✅ `non-MSA` _(Q4 2025)_ | ❌               | ✅ _(Q3 2026)_ | \-             |
 | **City of Redondo Beach**                                                     | ✅ `non-MSA` _(Q2 2026)_ | ❌               | \-             | \-             |
 | **City of Ripon**                                                             | \-                       | \-               | ✅ _(Q3 2026)_ | \-             |
-| **City of Roseville**                                                         | Q4 2026                  | Q4 2026          | \-             | \-             |
+| **City of Roseville**                                                         | Q1 2027                  | Q1 2027          | \-             | \-             |
 | **City of San Luis Obispo**                                                   | ✅ _(Q2 2026)_           | ✅ _(Q2 2026)_   | ✅ _(Q3 2026)_ | \-             |
 | **City of Santa Clarita**                                                     | ✅ `non-MSA` _(Q2 2026)_ | ❌               | \-             | \-             |
 | **City of Santa Maria**                                                       | 2027                     | 2027             | ✅ _(Q1 2025)_ | \-             |
@@ -93,7 +93,7 @@ Last updated: `3/09/2026`
 | **City of Torrance (Torrance Transit)**                                       | ✅ `non-MSA` _(Q2 2026)_ | ❌               | \-             | \-             |
 | **City of Union City**                                                        | ✅ `non-MSA` _(Q4 2025)_ | ❌               | \-             | \-             |
 | **City of Vacaville**                                                         | ✅ `non-MSA` _(Q4 2025)_ | ❌               | \-             | \-             |
-| **City of Wasco**                                                             | Q4 2026                  | Q4 2026          | \-             | \-             |
+| **City of Wasco**                                                             | Q1 2027                  | Q1 2027          | \-             | \-             |
 | **Cloverdale Transit**                                                        | ✅ `non-MSA` _(Q4 2025)_ | ❌               | \-             | \-             |
 | **County of Kern**                                                            | \-                       | \-               | ✅ _(Q1 2025)_ | \-             |
 | **County of Los Angeles - Department of Public Works**                        | ✅ `non-MSA` _(Q2 2026)_ | ❌               |                | \-             |
