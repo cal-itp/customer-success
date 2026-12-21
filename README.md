@@ -120,7 +120,7 @@ Last updated: `3/09/2026`
 | **Los Angeles World Airports**                                                | ✅ `non-MSA` _(Q2 2026)_ | ❌               | \-             | \-             |
 | **Madera County**                                                             | 2027                     | 2027             | \-             | \-             |
 | **Marin Transit**                                                             | ✅ `non-MSA` _(Q4 2025)_ | ❌               | \-             | \-             |
-| **Mendocino Transit Authority**                                               | ✅ _(Q1 2023)_           | Q4 2026          | ✅ _(Q1 2025)_ | \-             |
+| **Mendocino Transit Authority**                                               | ✅ _(Q1 2023)_           | ✅ _(Q4 2026)_   | ✅ _(Q1 2025)_ | \-             |
 | **Monterey-Salinas Transit**                                                  | ✅ _(Q2 2021)_           | ✅ _(Q4 2021)_   | ✅ _(Q1 2026)_ | \-             |
 | **Mountain Transit (MARTA)**                                                  | \-                       | \-               | ✅ _(Q1 2025)_ | \-             |
 | **Napa Valley Transportation Authority (NVTA)**                               | ✅ `non-MSA` _(Q4 2025)_ | ❌               | ✅ _(Q1 2026)_ | \-             |
